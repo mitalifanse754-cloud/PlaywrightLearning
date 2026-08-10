@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","8371","Add to cart item","chromium","2026-07-31","passed","2026-07-31","","clientApp.spec.js","",""
+"","3225","has title","chromium","2026-07-31","passed","2026-07-31","","example.spec.js","",""
+"","1761","get started link","chromium","2026-07-31","passed","2026-07-31","","example.spec.js","",""
